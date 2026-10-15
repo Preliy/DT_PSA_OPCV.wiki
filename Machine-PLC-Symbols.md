@@ -3,7 +3,7 @@
 > This page is **generated from the Unity twin**. Published from [`_docs/context/plc-symbols.md`](https://github.com/Preliy/DT_PSA_OPCV/blob/master/_docs/context/plc-symbols.md) — **edit it there, not here.** Changes made in the wiki are overwritten on the next sync.
 
 
-Every device that is a real PLC symbol: it carries `oc.deviceType` and **neither** `oc.aggregatedBy` **nor** `oc.simulationDevice`. 83 of them.
+Every device that is a real PLC symbol: it carries `oc.deviceType` and **neither** `oc.aggregatedBy` **nor** `oc.simulationDevice`. 87 of them.
 
 Devices excluded by that test are listed under their group's own page, so nobody generates a symbol for a panel button or a simulation-only device.
 
@@ -70,14 +70,18 @@ Devices excluded by that test are listed under their group's own page, so nobody
 | `B_Exit` | `MAIN.FG_Transport.Index05_B_Exit` | SensorBinary | `?` | FG_Transport |
 | `Y_Lift` | `MAIN.FG_Transport.Index05_Y_Lift` | Cylinder | `?` | FG_Transport |
 | `Y_Stopper` | `MAIN.FG_Transport.Index05_Y_Stopper` | Cylinder | `?` | FG_Transport |
+| `B_AxisMax` | `MAIN.FG_Transport.Lift01_B_AxisMax` | SensorBinary | `?` | FG_Transport |
+| `B_AxisMin` | `MAIN.FG_Transport.Lift01_B_AxisMin` | SensorBinary | `?` | FG_Transport |
 | `B_Detect` | `MAIN.FG_Transport.Lift01_B_Detect` | SensorBinary | `FB_SensorBinary` | FG_Transport |
 | `B_Exit` | `MAIN.FG_Transport.Lift01_B_Exit` | SensorBinary | `?` | FG_Transport |
 | `M_Conveyor` | `MAIN.FG_Transport.Lift01_M_Conveyor` | DriveSimple | `?` | FG_Transport |
-| `Y_Lift` | `MAIN.FG_Transport.Lift01_Y_Lift` | Cylinder | `?` | FG_Transport |
+| `Y_Lift` | `MAIN.FG_Transport.Lift01_Y_Lift` | DrivePosition | `?` | FG_Transport |
+| `B_AxisMax` | `MAIN.FG_Transport.Lift02_B_AxisMax` | SensorBinary | `?` | FG_Transport |
+| `B_AxisMin` | `MAIN.FG_Transport.Lift02_B_AxisMin` | SensorBinary | `?` | FG_Transport |
 | `B_Detect` | `MAIN.FG_Transport.Lift02_B_Detect` | SensorBinary | `FB_SensorBinary` | FG_Transport |
 | `B_Exit` | `MAIN.FG_Transport.Lift02_B_Exit` | SensorBinary | `?` | FG_Transport |
 | `M_Conveyor` | `MAIN.FG_Transport.Lift02_M_Conveyor` | DriveSimple | `?` | FG_Transport |
-| `Y_Lift` | `MAIN.FG_Transport.Lift02_Y_Lift` | Cylinder | `?` | FG_Transport |
+| `Y_Lift` | `MAIN.FG_Transport.Lift02_Y_Lift` | DrivePosition | `?` | FG_Transport |
 | `B_Detect` | `MAIN.FG_Transport.Stopper01_B_Detect` | SensorBinary | `FB_SensorBinary` | FG_Transport |
 | `B_Exit` | `MAIN.FG_Transport.Stopper01_B_Exit` | SensorBinary | `?` | FG_Transport |
 | `Y_Stopper` | `MAIN.FG_Transport.Stopper01_Y_Stopper` | Cylinder | `?` | FG_Transport |
@@ -100,7 +104,7 @@ Devices excluded by that test are listed under their group's own page, so nobody
 | Group | Symbols |
 |---|---:|
 | [FG_System](Machine-FG_System) | 10 |
-| [FG_Transport](Machine-FG_Transport) | 42 |
+| [FG_Transport](Machine-FG_Transport) | 46 |
 | [FG_01](Machine-FG_01) | 9 |
 | [FG_02](Machine-FG_02) | 1 |
 | [FG_03](Machine-FG_03) | 9 |
@@ -115,11 +119,12 @@ The interface a device type presents - its control function block, its process-i
 |---|---:|
 | [Button](Device-Button) | 2 |
 | [ControlBunker](Device-ControlBunker) | 1 |
-| [Cylinder](Device-Cylinder) | 35 |
+| [Cylinder](Device-Cylinder) | 33 |
 | [DataReader](Device-DataReader) | 3 |
+| [DrivePosition](Device-DrivePosition) | 2 |
 | [DriveSimple](Device-DriveSimple) | 4 |
 | [LinkByte](Device-LinkByte) | 1 |
 | [Lock](Device-Lock) | 6 |
 | [PanelSampler](Device-PanelSampler) | 2 |
-| [SensorBinary](Device-SensorBinary) | 25 |
+| [SensorBinary](Device-SensorBinary) | 29 |
 | [SignalBinary](Device-SignalBinary) | 4 |

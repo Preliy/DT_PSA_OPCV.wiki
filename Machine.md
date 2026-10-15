@@ -24,14 +24,14 @@ Two conveyor levels. The lower accumulates and returns, the upper carries FG_01 
 | Group | Control PLC path | Symbols | Behaviour | Function |
 |---|---|---:|---|---|
 | [FG_System](Machine-FG_System) | `MAIN.Machine.FG_System` | 10 | [contract](Behaviour-FG_System-Safety) | Cell infrastructure - safety enclosure, interlocked doors, operator panel, signal tower and monitors. |
-| [FG_Transport](Machine-FG_Transport) | `MAIN.Machine.FG_Transport` | 42 | [contract](Behaviour-Transport) | Two level pallet conveyor in the Bosch TS style. |
+| [FG_Transport](Machine-FG_Transport) | `MAIN.Machine.FG_Transport` | 46 | [contract](Behaviour-Transport) | Two level pallet conveyor in the Bosch TS style. |
 | [FG_01](Machine-FG_01) | `MAIN.Machine.FG_01` | 9 | [contract](Behaviour-FG_01) | Identifies the payload and applies a laser mark. |
 | [FG_02](Machine-FG_02) | `MAIN.Machine.FG_02` | 1 | [contract](Behaviour-FG_02) | Optical inspection. |
 | [FG_03](Machine-FG_03) | `MAIN.Machine.FG_03` | 9 | [contract](Behaviour-FG_03) | Transfers the part from slot 1 to slot 2 of the pallet, flipping it 180 degrees on the way. |
 | [FG_04](Machine-FG_04) | `MAIN.Machine.FG_04` | 2 | [contract](Behaviour-FG_04) | Presses the part home into its slot and checks that it seated correctly. |
 | [FG_05](Machine-FG_05) | `MAIN.Machine.FG_05` | 10 | [contract](Behaviour-FG_05) | Fits a cap from the bunker onto the part carried on the pallet. |
 
-**83 twin devices** across 7 groups - see [plc-symbols.md](Machine-PLC-Symbols). Each group's page carries its own hierarchy, components and Unity detail, and links to the control implementation in each vendor module.
+**87 twin devices** across 7 groups - see [plc-symbols.md](Machine-PLC-Symbols). Each group's page carries its own hierarchy, components and Unity detail, and links to the control implementation in each vendor module.
 
 ## Scenes
 
@@ -39,8 +39,8 @@ One machine, one prefab - `Unity/Assets/Demo_1/Prefabs/Machine_1.prefab` - insta
 
 | Scene | Vendor | Symbols | |
 |---|---|---:|---|
-| `VC_Demo_1_Beckhoff_1` | Beckhoff | 83 | **reference for these pages** |
-| `VC_Demo_1_Siemens_1` | Siemens | 83 |  |
+| `VC_Demo_1_Beckhoff_1` | Beckhoff | 87 | **reference for these pages** |
+| `VC_Demo_1_Siemens_1` | Siemens | 87 |  |
 
 15 node(s) differ and are marked † wherever they appear - all of them under an operator panel. Unmarked is the machine.
 
@@ -49,13 +49,13 @@ One machine, one prefab - `Unity/Assets/Demo_1/Prefabs/Machine_1.prefab` - insta
 This repository is master for **structure**. Each vendor module is master for how that structure is realised in a control platform, and keeps its own knowledge base:
 
 - **Beckhoff** (Beckhoff TwinCAT 3) — [the machine in Beckhoff](https://github.com/Preliy/DT_PSA_OPCV_Beckhoff/wiki/Machine)
-- **Siemens** (Siemens TIA Portal) — [DT_PSA_OPCV_Siemens](https://github.com/Preliy/DT_PSA_OPCV_Siemens), _no knowledge base published yet_
+- **Siemens** (Siemens TIA Portal) — [DT_PSA_OPCV_Siemens](https://github.com/slickz44/DT_PSA_OPCV_Siemens), _no knowledge base published yet_
 
 ## How the groups drive each other
 
 **Every processing group is served by an Index unit in `FG_Transport`.** The Index stops the pallet, lifts it to fix the payload, and only then asks the group to run; the pallet does not move until the group answers. The three invariants that coupling has to preserve, and the step chain that enforces them, are in [`transport-behaviour.md`](Behaviour-Transport).
 
-Scene wiring measured **2026-08-23T17:11:57Z** from the live Editor, not inferred from naming.
+Scene wiring measured **2026-10-14T20:07:33Z** from the live Editor, not inferred from naming.
 
 ```
 Index01     -> Index02  -- serves FG_01

@@ -42,6 +42,7 @@
 - [[Device-ControlBunker]]
 - [[Device-Cylinder]]
 - [[Device-DataReader]]
+- [[Device-DrivePosition]]
 - [[Device-DriveSimple]]
 - [[Device-Lamp]]
 - [[Device-LinkByte]]
@@ -53,4 +54,4 @@
 **Control platforms**
 
 - [Beckhoff TwinCAT 3](https://github.com/Preliy/DT_PSA_OPCV_Beckhoff/wiki)
-- [Siemens TIA Portal](https://github.com/Preliy/DT_PSA_OPCV_Siemens) — no wiki yet
+- [Siemens TIA Portal](https://github.com/slickz44/DT_PSA_OPCV_Siemens) — no wiki yet
